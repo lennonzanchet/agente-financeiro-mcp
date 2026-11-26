@@ -1,0 +1,11 @@
+{
+  "name": "agente-financeiro-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chat financeiro em modo demonstração (dados fictícios) — Etapa 1 do guia",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test tests/motor.test.mjs"
+  }
+}

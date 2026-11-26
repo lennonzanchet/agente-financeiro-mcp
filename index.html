@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assistente financeiro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="lateral">
+    <div class="logo"><span class="monograma">R</span><strong id="marca"></strong></div>
+    <button id="nova" class="nova">+ Nova conversa</button>
+    <h2>Histórico</h2>
+    <ul id="historico"></ul>
+  </aside>
+  <main>
+    <div class="selo" id="selo"></div>
+    <section id="mensagens" class="mensagens" aria-live="polite"></section>
+    <form id="form" class="entrada">
+      <textarea id="entrada" rows="1" placeholder="Pergunte sobre contas, saldos e gastos…" aria-label="Mensagem"></textarea>
+      <button id="enviar" type="submit">Enviar</button>
+    </form>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
